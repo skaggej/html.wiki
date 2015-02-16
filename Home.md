@@ -1,4 +1,4 @@
-# <a title="jQueryAccordion-SP-FAQs>jQueryAccordion-SP-FAQs.html</a> #
+# <a title="jQueryAccordion-SP-FAQs">jQueryAccordion-SP-FAQs.html</a> #
 ![jQueryAccordion-SP-FAQs-1.png](https://github.com/skaggej/html/blob/master/screenshots/jQueryAccordion-SP-FAQs-1.png)  
 Get it here: https://github.com/skaggej/html/blob/master/jQueryAccordion-SP-FAQs.html
 ###
